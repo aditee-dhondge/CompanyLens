@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="100%">
+<rect x="88" y="4" width="144" height="250" rx="16" fill="#20202a" />
+<rect x="94" y="11" width="132" height="236" rx="11" fill="#f4f4f8" />
+<rect x="135" y="15" width="50" height="8" rx="4" fill="#20202a" />
+<rect x="100" y="31" width="120" height="25" rx="4" fill="#fff" />
+<rect x="105" y="36" width="15" height="15" rx="4" fill="#9857b5" />
+<text x="124" y="45" fill="#20202a">CompanyLens</text>
+<rect x="100" y="62" width="120" height="36" rx="5" fill="#fff" stroke="#ddd" />
+<text x="107" y="75" fill="#9857b5">COMPANY INTELLIGENCE</text>
+<text x="107" y="86" fill="#20202a">Tarangini Packaging</text>
+{#each [{x:100,y:104,t:"Revenue",v:"₹11.25 Cr"},{x:162,y:104,t:"Profit",v:"₹1.02 Cr"},{x:100,y:148,t:"Margin",v:"9.10%"},{x:162,y:148,t:"Filings",v:"18"}] as a}
+<rect width="58" height="39" rx="5" fill="#fff" stroke="#ddd" />
+<text fill="#777">{a.t}</text>
+<text fill="#20202a">{a.v}</text>
+{/each}
+<rect x="100" y="193" width="120" height="47" rx="5" fill="#fff" stroke="#ddd" />
+<text x="106" y="204" fill="#20202a">Revenue trend</text>
+{#each [4,8,15,12,0,23,29,2,30] as h,i}
+<rect width="8" rx="1" fill="#9857b5" />
+{/each}
+</svg>

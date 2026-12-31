@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 205" width="100%">
+{#each [-25,0,25,50,75,100] as v}
+<line x1="35" x2="340" stroke="currentColor" />
+<text x="29" fill="currentColor">{v}</text>
+{/each}
+{#each [-3.1,4.1,18.2,-22.6,null,29.8,54,.77,102.3] as v,i}
+{#if v!==null}
+<rect>=0?144-v*1.1:144} width="22" height={Math.abs(v)*1.1} rx="2" fill={i===7?"#D99A30":v>=0?"#329B78":"#D45A60"}/>
+{:else}
+<text y="135" fill="currentColor" opacity=".6">N/A</text>
+{/if}
+<text y="188" fill="currentColor">{16+i}–{17+i}</text>
+{/each}
+</svg>

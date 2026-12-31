@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 225" width="100%">
+{#each [0,300,600,900,1200] as v}
+<line x1="39" x2="340" stroke="currentColor" opacity=".12" />
+<text x="33" fill="currentColor" opacity=".65">{v}</text>
+{/each}
+{#each [18.4,96.4,214.7,198.3,null,412.9,638,8.91,1124.6] as v,i}
+{#if v!==null}
+<rect width="22" rx="2" />
+{:else}
+<rect y="155" width="22" height="25" rx="2" stroke="currentColor" opacity=".45" fill="none" />
+<text y="148" fill="currentColor">N/A</text>
+{/if}
+<text y="195" fill="currentColor" opacity=".75">{16+i}–{17+i}</text>
+{/each}
+<line x1="287" y1="176" x2="287" y2="134" stroke="#D99A30" />
+<text x="287" y="128" fill="#D99A30">Anomaly</text>
+</svg>

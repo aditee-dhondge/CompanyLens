@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150" width="100%">
+{#each [0,300,600,900,1200] as v}
+<line x1="30" x2="315" stroke="#e6e6ec" />
+<text x="25" fill="#64748b">{v}</text>
+{/each}
+{#each [18.4,96.4,214.7,198.3,null,412.9,638,8.91,1124.6] as v,i}
+{#if v!==null}
+<rect width="21" rx="2" />
+{:else}
+<text y="115" fill="#64748b">N/A</text>
+{/if}
+<text y="140" fill="#64748b">{16+i}–{17+i}</text>
+{/each}
+</svg>

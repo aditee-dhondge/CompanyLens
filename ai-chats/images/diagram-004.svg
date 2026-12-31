@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 365" width="100%">
+{#each [{y:8,t:"Input JSON Dataset",s:"Original company filings",c:"#8050A0"},{y:79,t:"Validation & Parsing",s:"Check structure, fields and types",c:"#3977AD"},{y:150,t:"Data Processing Engine",s:"Normalize, deduplicate, resolve revisions",c:"#3977AD"},{y:221,t:"Analytics & Anomaly Detection",s:"Financial metrics, timeline, quality flags",c:"#218C79"},{y:292,t:"React Dashboard",s:"Charts, company story and filing explorer",c:"#8050A0"}] as n,i}
+<rect x="25" width="290" height="53" rx="8" />
+<text x="170">{n.t}</text>
+<text x="170" fill="currentColor">{n.s}</text>
+{#if i
+{/if}
+{/each}
+</svg>
