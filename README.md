@@ -2,6 +2,12 @@
 
 CompanyLens is a responsive company intelligence dashboard that transforms raw corporate filing data into meaningful, structured and interactive business insights.
 
+## Live Demo
+
+**Live Website:** [Explore CompanyLens](https://company-lens-one.vercel.app/)
+
+**GitHub Repository:** [CompanyLens Source Code](https://github.com/aditee-dhondge/CompanyLens)
+
 ## Key Features
 
 - **Company Overview:** Displays company information, revenue, profit, profit margin and filing statistics.
@@ -12,6 +18,7 @@ CompanyLens is a responsive company intelligence dashboard that transforms raw c
 - **Data Normalization:** Converts different financial units into standardized Indian currency values.
 - **Revised Accounts Handling:** Prioritizes revised financial statements for financial analysis while preserving filing history.
 - **JSON Upload:** Supports importing external filing datasets.
+- **Reset Functionality:** Restores the original dataset.
 - **Error Handling:** Rejects invalid JSON files while retaining the previous valid dataset.
 - **Responsive Design:** Supports desktop and mobile devices.
 
@@ -25,6 +32,8 @@ CompanyLens is a responsive company intelligence dashboard that transforms raw c
 - Recharts
 - Lucide React
 - JSON
+- Git and GitHub
+- Vercel
 
 ## Data Processing Workflow
 
@@ -46,6 +55,14 @@ The provided dataset contains corporate filings for Tarangini Packaging Private 
 
 ## Running the Project Locally
 
+Clone the repository:
+
+`git clone https://github.com/aditee-dhondge/CompanyLens.git`
+
+Navigate to the project directory:
+
+`cd CompanyLens`
+
 Install dependencies:
 
 `npm install`
@@ -65,6 +82,20 @@ Preview the production build:
 ## Design Approach
 
 CompanyLens focuses on data transparency, accuracy, usability and meaningful visualization. Potential data inconsistencies are highlighted rather than silently corrected, allowing users to inspect the original filing information and understand the processing decisions.
+
+## Testing and Validation
+
+The application has been tested for JSON uploads, navigation, interactive financial charts, data quality filters, filing search, filing type filters, expandable filing details, pagination and invalid JSON error handling.
+
+Reset functionality has been partially verified using the original dataset.
+
+The production build has been completed successfully, and the application has been deployed on Vercel.
+
+## Deployment
+
+The application is deployed using Vercel and connected to the GitHub repository for automatic deployments.
+
+Live URL: https://company-lens-one.vercel.app/
 
 ## Future Enhancements
 
